@@ -1,0 +1,23 @@
+<view class="product-container">
+  <view class="title">菜单</view>
+  <view class="product-list">
+    <view class="product-item " wx:for="{{menuList}}" wx:for-index="index" wx:key="id">
+      <movable-area>
+        <movable-view class="bg-gradual-orange" out-of-bounds="true" direction="horizontal" x="{{item.xmove}}"
+          inertia="true"
+          data-productIndex="{{index}}"
+        >
+          <view class="product-item-wrap">
+            <view class="product-movable-item">
+              <view class="product-movable-item-name">
+                <text class="text-xl">{{item.name}}</text>
+              </view>
+            </view>
+          </view>
+        </movable-view>
+      </movable-area>
+      <view class="delete-btn" data-id="{{item.id}}" bind:tap="handleDeleteProduct">删除</view>
+    </view>
+    <button class="bg-gradual-green" bind:tap="handleAddProduct">添加</button>
+  </view>
+</view>

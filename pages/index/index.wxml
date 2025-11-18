@@ -1,0 +1,12 @@
+<!--index.wxml-->
+<view class="container" bind:touchstart="touchStart" bind:touchend="touchEnd">
+  <view class="content">
+    <view class="text">
+      <text class="text-sl">今天吃</text>
+      <text class="text-sl food">{{food}}{{status === 'run'? '?':'!'}}</text>
+    </view>
+    <button class="bg-gradual-orange shadow" bind:tap="changeOther">
+      {{!isStart ? "开始": status === 'run' ? "停" :"换一个"}}
+    </button>
+  </view>
+</view>

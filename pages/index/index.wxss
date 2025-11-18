@@ -1,0 +1,15 @@
+
+.content {
+  margin-top: 40%;
+}
+.text {
+  margin-bottom: 20px;
+}
+.content button {
+  border-radius: 20px;
+}
+.food {
+  font-weight: 500;
+}
+
+
